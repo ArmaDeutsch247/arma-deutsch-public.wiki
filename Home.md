@@ -1,1 +1,1 @@
-Welcome to the arma-deutsch-public wiki!
+Hier könnt ihr De Changelogs für unsere Server finden.
