@@ -6,4 +6,5 @@
   * [2.2026.5](https://github.com/ArmaDeutsch247/arma-deutsch-public/wiki/2.2026.5-%E2%80%90-Optimierungen) - 18.02.2026
   * [2.2026.6](https://github.com/ArmaDeutsch247/arma-deutsch-public/wiki/2.2026.6-%E2%80%90-Optimierungen) - 22.02.2026
 * Arma Deutsch 24-7 Server #3
-  * [3.2026.1](https://github.com/ArmaDeutsch247/arma-deutsch-public/wiki/3.2026.1--%7C-Mapwechsel-Belleau-Wood) - *tbd*
+  * [3.2026.1](https://github.com/ArmaDeutsch247/arma-deutsch-public/wiki/3.2026.1-%7C-Performance-Optimierung-Konsolen) - 23.02.2026
+  * [3.2026.x]() - *tbd*
